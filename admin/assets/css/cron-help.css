@@ -1,0 +1,112 @@
+/* PhoneixGuard: cron instructions popup. Loaded only while the notice shows. */
+.phoneixguard-cron-notice .phoneixguard-inline-form {
+	display: inline;
+	margin-left: 8px;
+}
+
+.phoneixguard-dialog {
+	width: min(760px, calc(100vw - 32px));
+	max-height: calc(100vh - 64px);
+	padding: 0;
+	border: 0;
+	border-radius: 12px;
+	box-shadow: 0 24px 64px rgba(15, 23, 42, 0.35);
+	color: #1e293b;
+}
+
+.phoneixguard-dialog::backdrop {
+	background: rgba(15, 23, 42, 0.55);
+}
+
+.phoneixguard-dialog[open] {
+	display: flex;
+	flex-direction: column;
+}
+
+.phoneixguard-dialog__head,
+.phoneixguard-dialog__foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 16px 24px;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.phoneixguard-dialog__foot {
+	justify-content: flex-end;
+	border-top: 1px solid #e2e8f0;
+	border-bottom: 0;
+}
+
+.phoneixguard-dialog__head h2 {
+	margin: 0;
+	font-size: 18px;
+}
+
+.phoneixguard-dialog__close {
+	border: 0;
+	background: none;
+	font-size: 26px;
+	line-height: 1;
+	cursor: pointer;
+	color: #64748b;
+}
+
+.phoneixguard-dialog__close:hover,
+.phoneixguard-dialog__close:focus {
+	color: #0f172a;
+}
+
+.phoneixguard-dialog__body {
+	padding: 8px 24px 16px;
+	overflow-y: auto;
+}
+
+.phoneixguard-dialog__body h3 {
+	margin: 20px 0 8px;
+	font-size: 14px;
+}
+
+.phoneixguard-dialog__body details {
+	margin: 6px 0;
+	padding: 8px 12px;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+}
+
+.phoneixguard-dialog__body summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.phoneixguard-dialog__warn {
+	padding: 8px 12px;
+	border-left: 4px solid #d97706;
+	background: #fffbeb;
+}
+
+.phoneixguard-copy {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 6px 0;
+}
+
+.phoneixguard-copy code {
+	flex: 1;
+	min-width: 0;
+	padding: 8px 10px;
+	overflow-x: auto;
+	white-space: nowrap;
+	border-radius: 6px;
+	background: #f1f5f9;
+	font-size: 12px;
+}
+
+@media (max-width: 600px) {
+	.phoneixguard-copy {
+		flex-direction: column;
+		align-items: stretch;
+	}
+}
